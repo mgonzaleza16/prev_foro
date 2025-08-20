@@ -1,0 +1,10 @@
+CREATE TABLE topicos (
+    id BIGSERIAL NOT NULL PRIMARY KEY,
+    titulo VARCHAR(100) NOT NULL UNIQUE,
+    mensaje TEXT NOT NULL,
+    fecha_creacion TIMESTAMP NOT NULL,
+    status VARCHAR(50) NOT NULL,
+    autor VARCHAR(100) NOT NULL,
+    curso VARCHAR(100) NOT NULL,
+    activo BOOLEAN NOT NULL
+);
